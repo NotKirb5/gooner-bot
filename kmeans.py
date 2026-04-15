@@ -11,10 +11,10 @@ import matplotlib.pyplot as plt
 import kagglehub
 
 
-kpath = kagglehub.dataset_download("alessandrasala79/ai-vs-human-generated-dataset")
+path = ''
 
 
-dataset = kpath + '/train.csv'
+dataset = 'data.csv'
 
 
 
@@ -216,7 +216,7 @@ if __name__ == "__main__":
     print("Loading labels from CSV...")
     labels_dict = classifier.load_labels_from_csv(
         csv_path, 
-        filename_col='file_name',  # Change to your CSV column name
+        filename_col='path',  # Change to your CSV column name
         label_col='label'          # Change to your CSV column name
     )
     
